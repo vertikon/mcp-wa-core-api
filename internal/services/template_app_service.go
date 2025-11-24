@@ -4,11 +4,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	"github.com/vertikon/mcp-hulk/internal/domain/value_objects"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-wa-core-api/internal/application/dtos"
+	"github.com/vertikon/mcp-wa-core-api/internal/domain/entities"
+	"github.com/vertikon/mcp-wa-core-api/internal/domain/repositories"
+	"github.com/vertikon/mcp-wa-core-api/internal/domain/value_objects"
+	"github.com/vertikon/mcp-wa-core-api/pkg/logger"
 	"go.uber.org/zap"
 )
 

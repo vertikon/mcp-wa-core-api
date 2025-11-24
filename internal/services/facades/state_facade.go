@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/state/store"
+	"github.com/vertikon/mcp-wa-core-api/internal/state/store"
 )
 
 // StateFacade provides a simplified interface for state operations
